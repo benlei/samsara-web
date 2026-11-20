@@ -1250,6 +1250,7 @@ fourStarCharacters:
       - 3.4.2
       - 4.4.2
       - 4.8.1
+      - 7.2.2
     dates:
       - start: '2020-11-11'
         end: '2020-12-01'
@@ -1269,6 +1270,8 @@ fourStarCharacters:
         end: '2024-03-13'
       - start: '2024-07-17'
         end: '2024-08-06'
+      - start: '2026-11-24'
+        end: ''
   - name: Chongyun
     versions:
       - 1.1.2
@@ -1986,6 +1989,7 @@ fourStarCharacters:
   - name: Aino
     versions:
       - 7.0.2
+      - 7.2.2
       - Luna I.2
       - Luna IV.2
       - Luna VI.1
@@ -1998,6 +2002,8 @@ fourStarCharacters:
         end: '2026-04-28'
       - start: '2026-09-01'
         end: '2026-09-23'
+      - start: '2026-11-24'
+        end: ''
   - name: Valeriy
     versions:
       - 7.2.1
@@ -2006,6 +2012,7 @@ fourStarCharacters:
         end: '2026-11-24'
   - name: Illuga
     versions:
+      - 7.2.2
       - Luna IV.2
       - Luna VI.1
     dates:
@@ -2013,6 +2020,8 @@ fourStarCharacters:
         end: '2026-02-25'
       - start: '2026-04-08'
         end: '2026-04-28'
+      - start: '2026-11-24'
+        end: ''
   - name: Jahoda
     versions:
       - Luna III.1
@@ -2983,6 +2992,24 @@ fiveStarWeapons:
     dates:
       - start: '2026-11-04'
         end: '2026-11-24'
+  - name: Golden Frostbound Oath
+    versions:
+      - 7.2.2
+      - Luna VI.1
+    dates:
+      - start: '2026-04-08'
+        end: '2026-04-28'
+      - start: '2026-11-24'
+        end: ''
+  - name: Lightbearing Moonshard
+    versions:
+      - 7.2.2
+      - Luna IV.2
+    dates:
+      - start: '2026-02-03'
+        end: '2026-02-25'
+      - start: '2026-11-24'
+        end: ''
   - name: A Teaspoon of Transcendence
     versions:
       - Luna VIII.1
@@ -3016,18 +3043,6 @@ fiveStarWeapons:
     dates:
       - start: '2026-02-25'
         end: '2026-03-17'
-  - name: Golden Frostbound Oath
-    versions:
-      - Luna VI.1
-    dates:
-      - start: '2026-04-08'
-        end: '2026-04-28'
-  - name: Lightbearing Moonshard
-    versions:
-      - Luna IV.2
-    dates:
-      - start: '2026-02-03'
-        end: '2026-02-25'
   - name: Nightweaver's Looking Glass
     versions:
       - Luna I.1
@@ -3099,6 +3114,7 @@ fourStarWeapons:
       - 5.8.2
       - 7.0.2
       - 7.1.2
+      - 7.2.2
       - Luna I.2
       - Luna III.2
       - Luna V.2
@@ -3188,6 +3204,8 @@ fourStarWeapons:
         end: '2026-09-23'
       - start: '2026-10-13'
         end: '2026-11-04'
+      - start: '2026-11-24'
+        end: ''
   - name: The Bell
     versions:
       - 1.0.1
@@ -3786,6 +3804,7 @@ fourStarWeapons:
       - 5.0.2
       - 5.3.1
       - 5.5.2
+      - 7.2.2
       - Luna VI.2
       - Luna VIII.2
     dates:
@@ -3827,6 +3846,8 @@ fourStarWeapons:
         end: '2026-05-20'
       - start: '2026-07-21'
         end: '2026-08-12'
+      - start: '2026-11-24'
+        end: ''
   - name: Eye of Perception
     versions:
       - 1.1.1
@@ -3848,6 +3869,7 @@ fourStarWeapons:
       - 5.4.1
       - 5.6.2
       - 7.0.2
+      - 7.2.2
       - Luna IV.2
       - Luna VI.1
     dates:
@@ -3893,6 +3915,8 @@ fourStarWeapons:
         end: '2026-04-28'
       - start: '2026-09-01'
         end: '2026-09-23'
+      - start: '2026-11-24'
+        end: ''
   - name: Rainslasher
     versions:
       - 1.1.1
@@ -4615,6 +4639,7 @@ fourStarWeapons:
       - 4.1.1
       - 4.6.1
       - 5.6.1
+      - 7.2.2
       - Luna II.2
     dates:
       - start: '2023-09-27'
@@ -4625,6 +4650,8 @@ fourStarWeapons:
         end: '2025-05-27'
       - start: '2025-11-11'
         end: '2025-12-03'
+      - start: '2026-11-24'
+        end: ''
   - name: The Dockhand's Assistant
     versions:
       - 4.1.1
@@ -4666,6 +4693,7 @@ fourStarWeapons:
       - 4.1.2
       - 4.6.2
       - 5.6.1
+      - 7.2.2
       - Luna II.2
     dates:
       - start: '2023-10-17'
@@ -4676,6 +4704,8 @@ fourStarWeapons:
         end: '2025-05-27'
       - start: '2025-11-11'
         end: '2025-12-03'
+      - start: '2026-11-24'
+        end: ''
   - name: Mountain-Bracing Bolt
     versions:
       - 5.1.1
