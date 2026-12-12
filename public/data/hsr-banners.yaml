@@ -22,7 +22,7 @@ fiveStarCharacters:
       - start: '2024-12-04'
         end: '2024-12-25'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Silver Wolf
     versions:
       - 1.1.1
@@ -88,7 +88,7 @@ fiveStarCharacters:
       - start: '2024-10-23'
         end: '2024-11-13'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Fu Xuan
     versions:
       - 1.3.2
@@ -202,7 +202,7 @@ fiveStarCharacters:
       - start: '2025-04-09'
         end: '2025-04-30'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Aventurine
     versions:
       - 2.1.2
@@ -605,15 +605,21 @@ fiveStarCharacters:
   - name: Robin • Summeretto
     versions:
       - 4.5.1
+      - 4.8.1
     dates:
       - start: '2026-08-26'
         end: '2026-09-12'
+      - start: '2026-12-23'
+        end: ''
   - name: Aventurine • Waveflair
     versions:
       - 4.5.2
+      - 4.8.2
     dates:
       - start: '2026-09-12'
         end: '2026-09-28'
+      - start: '2027-01-13'
+        end: ''
   - name: Pearl
     versions:
       - 4.6.1
@@ -626,6 +632,18 @@ fiveStarCharacters:
     dates:
       - start: '2026-11-11'
         end: '2026-12-02'
+  - name: Astra Yao
+    versions:
+      - 4.8.1
+    dates:
+      - start: '2026-12-23'
+        end: ''
+  - name: Ellen
+    versions:
+      - 4.8.1
+    dates:
+      - start: '2026-12-23'
+        end: ''
 fourStarCharacters:
   - name: Hook
     versions:
@@ -668,6 +686,7 @@ fourStarCharacters:
       - 3.1.2
       - 3.3.1
       - 3.8.2
+      - 4.8.1
     dates:
       - start: '2023-04-26'
         end: '2023-05-17'
@@ -687,6 +706,10 @@ fourStarCharacters:
         end: '2025-06-11'
       - start: '2026-01-07'
         end: ''
+      - start: '2026-12-23'
+        end: ''
+      - start: '2027-01-13'
+        end: ''
   - name: Pela
     versions:
       - 1.0.1
@@ -698,6 +721,7 @@ fourStarCharacters:
       - 3.2.1
       - 3.7.1
       - 4.0.1
+      - 4.8.1
     dates:
       - start: '2023-04-26'
         end: '2023-05-17'
@@ -721,6 +745,10 @@ fourStarCharacters:
         end: '2026-03-03'
       - start: '2026-03-03'
         end: '2026-03-25'
+      - start: '2026-12-23'
+        end: ''
+      - start: '2027-01-13'
+        end: ''
   - name: March 7th (Preservation)
     versions:
       - 1.0.2
@@ -838,7 +866,7 @@ fourStarCharacters:
       - start: '2026-11-11'
         end: '2026-12-02'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Dan Heng
     versions:
       - 1.1.1
@@ -960,7 +988,7 @@ fourStarCharacters:
       - start: '2026-11-11'
         end: '2026-12-02'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Arlan
     versions:
       - 1.2.1
@@ -1081,7 +1109,7 @@ fourStarCharacters:
       - start: '2026-11-11'
         end: '2026-12-02'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Guinaifen
     versions:
       - 1.4.2
@@ -1120,6 +1148,7 @@ fourStarCharacters:
       - 3.6.2
       - 4.0.1
       - 4.4.1
+      - 4.8.1
     dates:
       - start: '2023-12-06'
         end: '2023-12-27'
@@ -1143,6 +1172,10 @@ fourStarCharacters:
         end: '2026-07-24'
       - start: '2026-08-05'
         end: '2026-08-26'
+      - start: '2026-12-23'
+        end: ''
+      - start: '2027-01-13'
+        end: ''
   - name: Xueyi
     versions:
       - 1.6.1
@@ -1281,7 +1314,7 @@ fiveStarWeapons:
       - start: '2024-12-04'
         end: '2024-12-25'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Incessant Rain
     versions:
       - 1.1.1
@@ -1347,7 +1380,7 @@ fiveStarWeapons:
       - start: '2024-10-23'
         end: '2024-11-13'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: She Already Shut Her Eyes
     versions:
       - 1.3.2
@@ -1459,7 +1492,7 @@ fiveStarWeapons:
       - start: '2025-04-09'
         end: '2025-04-30'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
       - start: ''
         end: ''
   - name: Inherently Unjust Destiny
@@ -1864,15 +1897,21 @@ fiveStarWeapons:
   - name: Rise and Sing
     versions:
       - 4.5.1
+      - 4.8.1
     dates:
       - start: '2026-08-26'
         end: '2026-09-12'
+      - start: '2026-12-23'
+        end: ''
   - name: Summer Rides the Surf
     versions:
       - 4.5.2
+      - 4.8.2
     dates:
       - start: '2026-09-12'
         end: '2026-09-28'
+      - start: '2027-01-13'
+        end: ''
   - name: Colors for Tomorrow
     versions:
       - 4.6.1
@@ -1885,6 +1924,18 @@ fiveStarWeapons:
     dates:
       - start: '2026-11-11'
         end: '2026-12-02'
+  - name: No Shifts on Rainy Days
+    versions:
+      - 4.8.3
+    dates:
+      - start: ''
+        end: ''
+  - name: Shine Bright Like Her
+    versions:
+      - 4.8.4
+    dates:
+      - start: ''
+        end: ''
 fourStarWeapons:
   - name: Good Night and Sleep Well
     versions:
@@ -2041,6 +2092,7 @@ fourStarWeapons:
       - 2.6.3
       - 3.3.1
       - 4.1.1
+      - 4.8.1
     dates:
       - start: '2023-06-07'
         end: '2023-06-28'
@@ -2054,6 +2106,10 @@ fourStarWeapons:
         end: '2026-04-08'
       - start: '2026-04-08'
         end: '2026-04-22'
+      - start: '2026-12-23'
+        end: ''
+      - start: '2027-01-13'
+        end: ''
       - start: ''
         end: ''
   - name: Memories of the Past
@@ -2140,7 +2196,7 @@ fourStarWeapons:
       - start: '2026-11-11'
         end: '2026-12-02'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
       - start: ''
         end: ''
   - name: A Secret Vow
@@ -2245,6 +2301,7 @@ fourStarWeapons:
       - 2.7.2
       - 3.4.3
       - 4.0.1
+      - 4.8.1
     dates:
       - start: '2023-08-09'
         end: '2023-08-30'
@@ -2262,6 +2319,12 @@ fourStarWeapons:
         end: '2026-03-03'
       - start: '2026-03-03'
         end: '2026-03-25'
+      - start: '2026-12-23'
+        end: ''
+      - start: '2027-01-13'
+        end: ''
+      - start: ''
+        end: ''
   - name: The Birth of the Self
     versions:
       - 1.2.2
@@ -2353,7 +2416,7 @@ fourStarWeapons:
       - start: '2026-11-11'
         end: '2026-12-02'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
       - start: ''
         end: ''
   - name: Under the Blue Sky
@@ -2400,6 +2463,7 @@ fourStarWeapons:
       - 2.7.2
       - 3.7.1
       - 3.8.1
+      - 4.8.1
     dates:
       - start: '2024-04-17'
         end: '2024-05-08'
@@ -2411,6 +2475,12 @@ fourStarWeapons:
         end: '2025-12-17'
       - start: '2025-12-17'
         end: '2026-01-07'
+      - start: '2026-12-23'
+        end: ''
+      - start: '2027-01-13'
+        end: ''
+      - start: ''
+        end: ''
   - name: Boundless Choreo
     versions:
       - 2.2.1
@@ -2486,7 +2556,7 @@ fourStarWeapons:
       - start: '2026-11-11'
         end: '2026-12-02'
       - start: '2026-12-02'
-        end: ''
+        end: '2026-12-23'
   - name: Dream's Montage
     versions:
       - 2.6.1
