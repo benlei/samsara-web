@@ -1105,6 +1105,7 @@ fourStarCharacters:
       - 4.3.1
       - 5.2.1
       - 7.0.1
+      - 7.3.1
       - Luna I.2
       - Luna V.1
     dates:
@@ -1134,6 +1135,8 @@ fourStarCharacters:
         end: '2026-03-17'
       - start: '2026-08-12'
         end: '2026-09-01'
+      - start: '2026-12-16'
+        end: ''
   - name: Xingqiu
     versions:
       - 1.0.2
@@ -1731,6 +1734,7 @@ fourStarCharacters:
       - 3.6.1
       - 4.6.2
       - 5.6.1
+      - 7.3.1
     dates:
       - start: '2022-11-18'
         end: '2022-12-07'
@@ -1740,6 +1744,8 @@ fourStarCharacters:
         end: '2024-06-05'
       - start: '2025-05-07'
         end: '2025-05-27'
+      - start: '2026-12-16'
+        end: ''
   - name: Faruzan
     versions:
       - 3.3.1
@@ -2001,9 +2007,12 @@ fourStarCharacters:
   - name: Alyosha
     versions:
       - 7.0.1
+      - 7.3.1
     dates:
       - start: '2026-08-12'
         end: '2026-09-01'
+      - start: '2026-12-16'
+        end: ''
   - name: Aino
     versions:
       - 7.0.2
@@ -2853,7 +2862,7 @@ fiveStarWeapons:
       - start: '2025-08-19'
         end: '2025-09-10'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Fang of the Mountain King
     versions:
       - 5.0.2
@@ -2865,7 +2874,7 @@ fiveStarWeapons:
       - start: '2025-05-27'
         end: '2025-06-18'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Peak Patrol Song
     versions:
       - 5.1.1
@@ -2880,7 +2889,7 @@ fiveStarWeapons:
       - start: '2025-12-23'
         end: '2026-01-14'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Astral Vulture's Crimson Plumage
     versions:
       - 5.2.1
@@ -2895,7 +2904,7 @@ fiveStarWeapons:
       - start: '2026-04-08'
         end: '2026-04-28'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: A Thousand Blazing Suns
     versions:
       - 5.3.1
@@ -2937,7 +2946,7 @@ fiveStarWeapons:
       - start: '2025-12-23'
         end: '2026-01-14'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Symphonist of Scents
     versions:
       - 5.6.1
@@ -3018,7 +3027,7 @@ fiveStarWeapons:
       - start: '2026-04-08'
         end: '2026-04-28'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Lightbearing Moonshard
     versions:
       - 7.2.2
@@ -3027,6 +3036,18 @@ fiveStarWeapons:
       - start: '2026-02-03'
         end: '2026-02-25'
       - start: '2026-11-24'
+        end: '2026-12-16'
+  - name: Silverdawn
+    versions:
+      - 7.3.1
+    dates:
+      - start: '2026-12-16'
+        end: ''
+  - name: Torrents of Spring
+    versions:
+      - 7.3.1
+    dates:
+      - start: '2026-12-16'
         end: ''
   - name: A Teaspoon of Transcendence
     versions:
@@ -3133,6 +3154,7 @@ fourStarWeapons:
       - 7.0.2
       - 7.1.2
       - 7.2.2
+      - 7.3.1
       - Luna I.2
       - Luna III.2
       - Luna V.2
@@ -3223,6 +3245,8 @@ fourStarWeapons:
       - start: '2026-10-13'
         end: '2026-11-04'
       - start: '2026-11-24'
+        end: '2026-12-16'
+      - start: '2026-12-16'
         end: ''
   - name: The Bell
     versions:
@@ -3689,6 +3713,7 @@ fourStarWeapons:
       - 5.4.2
       - 5.7.2
       - 7.0.1
+      - 7.3.1
       - Luna I.1
       - Luna II.2
       - Luna V.1
@@ -3740,6 +3765,8 @@ fourStarWeapons:
         end: '2026-07-21'
       - start: '2026-08-12'
         end: '2026-09-01'
+      - start: '2026-12-16'
+        end: ''
   - name: Sacrificial Greatsword
     versions:
       - 1.0.2
@@ -3865,7 +3892,7 @@ fourStarWeapons:
       - start: '2026-07-21'
         end: '2026-08-12'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Eye of Perception
     versions:
       - 1.1.1
@@ -3934,7 +3961,7 @@ fourStarWeapons:
       - start: '2026-09-01'
         end: '2026-09-23'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Rainslasher
     versions:
       - 1.1.1
@@ -3953,6 +3980,7 @@ fourStarWeapons:
       - 5.3.2
       - 5.7.2
       - 7.2.1
+      - 7.3.1
       - Luna III.1
       - Luna VI.2
       - Luna VII.2
@@ -3998,6 +4026,8 @@ fourStarWeapons:
         end: '2026-07-21'
       - start: '2026-11-04'
         end: '2026-11-24'
+      - start: '2026-12-16'
+        end: ''
   - name: Rust
     versions:
       - 1.1.1
@@ -4200,6 +4230,7 @@ fourStarWeapons:
       - 5.1.2
       - 5.3.2
       - 5.6.2
+      - 7.3.1
       - Luna I.2
       - Luna VI.1
     dates:
@@ -4241,6 +4272,8 @@ fourStarWeapons:
         end: '2025-10-22'
       - start: '2026-04-08'
         end: '2026-04-28'
+      - start: '2026-12-16'
+        end: ''
   - name: Favonius Greatsword
     versions:
       - 1.2.1
@@ -4669,7 +4702,7 @@ fourStarWeapons:
       - start: '2025-11-11'
         end: '2025-12-03'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: The Dockhand's Assistant
     versions:
       - 4.1.1
@@ -4723,7 +4756,7 @@ fourStarWeapons:
       - start: '2025-11-11'
         end: '2025-12-03'
       - start: '2026-11-24'
-        end: ''
+        end: '2026-12-16'
   - name: Mountain-Bracing Bolt
     versions:
       - 5.1.1
@@ -4805,9 +4838,12 @@ fourStarWeapons:
   - name: Breezeborne Refrain
     versions:
       - 7.1.1
+      - 7.3.1
     dates:
       - start: '2026-09-23'
         end: '2026-10-13'
+      - start: '2026-12-16'
+        end: ''
   - name: New Bough
     versions:
       - 7.1.1
